@@ -153,3 +153,13 @@ RinkMaster is licensed under the MIT License. See [LICENSE](LICENSE) for the ful
 ## Architecture & Design
 
 For deeper technical details on module boundaries, high-score synchronization, and caching architecture, see [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
+
+---
+
+## Legal & Content Disclaimer
+
+RinkMaster is a utility designed to manage and synchronize your own personal arcade cabinets and local emulators. **RinkMaster does not provide, host, or distribute game ROMs, BIOS files, emulator binaries, or copyrighted arcade assets.**
+
+- Users are solely responsible for obtaining and utilizing legally acquired ROM sets and system BIOS files.
+- All game titles, screenshots, marquees, and company trademarks mentioned in documentation or screenshots are the property of their respective copyright holders and are used solely for identification and compatibility purposes.
+- RinkMaster is an independent open-source project and is not affiliated with, endorsed by, or associated with MAME, RetroPie, or any game publisher.
